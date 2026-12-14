@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KFC CHICKEN presents a fun, beginner-friendly introduction to Artificial Intelligence.">
+<title>KFC CHICKEN | AI for Beginners</title>
+<style>
+:root{--red:#e3262e;--gold:#ffbf36;--ink:#202033;--muted:#686b7d;--cream:#fffaf2;--line:#eee8df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+.wrap{width:min(1100px,90%);margin:auto}a{text-decoration:none;color:inherit}
+header{height:76px;background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.head{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.7px}
+.brand-mark{width:40px;height:40px;border-radius:13px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:23px}
+.brand em{font-style:normal;color:var(--red)}
+nav{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:bold;color:#55596b}
+nav a:hover{color:var(--red)}.navbtn{background:var(--red);color:white;padding:10px 16px;border-radius:9px}
+.hero{padding:75px 0 65px;background:radial-gradient(circle at 82% 20%,#ffe7c4,transparent 30%),linear-gradient(120deg,#fffaf2,#fff)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.pill{display:inline-block;padding:7px 12px;border-radius:30px;background:#fff0d2;color:#8b4b00;font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(43px,6vw,69px);line-height:1.02;letter-spacing:-3px;margin:20px 0}
+h1 em{font-style:normal;color:var(--red)}.lead{font-size:18px;color:var(--muted);max-width:570px}
+.btn{display:inline-block;padding:14px 20px;border-radius:10px;font-size:14px;font-weight:900;margin:10px 8px 0 0}
+.primary{background:var(--red);color:white;box-shadow:0 9px 22px #e3262e33}.secondary{background:#fff;border:1px solid #e6ded2}
+.micro{font-size:12px;color:#858797;margin-top:17px}
+.art{min-height:360px;display:grid;place-items:center;position:relative}
+.glow{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#ffe0a3,#ffc8c8)}
+.panel{position:relative;width:310px;padding:24px;border-radius:22px;background:#ffffffed;border:1px solid white;box-shadow:0 25px 70px #71351d24;transform:rotate(2deg)}
+.panel-top{font-size:11px;color:#8b8b99;font-weight:900;letter-spacing:1px}.bot{font-size:48px;margin:15px 0 4px}
+.panel h3{font-size:23px;line-height:1.2;margin:5px 0}.panel p{font-size:12px;color:var(--muted)}
+.chat{background:#fff1e8;padding:12px;border-radius:10px;font-size:12px}.float{position:absolute;background:#fff;padding:10px 13px;border-radius:10px;box-shadow:0 9px 25px #553b251a;font-size:11px;font-weight:900}
+.f1{right:0;top:40px}.f2{left:0;bottom:35px}
+.trust{padding:18px 0;border-block:1px solid var(--line);text-align:center;font-size:12px;font-weight:900;color:#77798a}
+.trust span{margin:0 14px}
+section.content{padding:75px 0}.center{text-align:center;max-width:690px;margin:0 auto 38px}
+.eyebrow{font-size:11px;letter-spacing:2px;color:var(--red);font-weight:900}
+.center h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-1.5px;margin:10px 0}
+.center p{color:var(--muted)}
+.cards,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:25px;border:1px solid var(--line);border-radius:15px;background:#fff}
+.icon{font-size:25px;background:#fff0d2;width:47px;height:47px;border-radius:13px;display:grid;place-items:center}
+.card h3{margin:15px 0 7px}.card p,.step p{font-size:13px;color:var(--muted);margin:0}
+.joke{background:#202033;color:white;padding:48px 0}.joke-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.joke h2{font-size:30px;line-height:1.2;margin:8px 0}.joke p{color:#d1d1dc;margin:0}.big-emoji{font-size:48px}
+.step{padding:22px;border-left:3px solid #ffd16b}.step b{font-size:12px;color:var(--red)}.step h3{margin:8px 0}
+.offer{padding:38px;border-radius:18px;background:var(--cream);border:1px solid #f0e4d2;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.offer h2{font-size:30px;line-height:1.15;margin:8px 0}.offer p{color:var(--muted);margin:0}
+.faq{max-width:760px;margin:auto}.faq details{padding:17px 0;border-bottom:1px solid var(--line)}
+summary{font-weight:900;cursor:pointer}.faq p{font-size:14px;color:var(--muted)}
+.final{text-align:center;padding:75px 15px;background:linear-gradient(120deg,#fff2db,#fff6f5)}
+.final h2{font-size:clamp(34px,5vw,49px);line-height:1.1;letter-spacing:-2px;margin:12px 0}
+.final p{max-width:560px;margin:0 auto 20px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#858797;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer b{color:var(--ink)}
+@media(max-width:740px){nav a:not(.navbtn){display:none}.hero{padding:50px 0}.hero-grid{grid-template-columns:1fr}.art{min-height:320px}.glow{width:250px;height:250px}.cards,.steps{grid-template-columns:1fr}.joke-inner,.offer{align-items:flex-start;flex-direction:column}.trust span{display:inline-block;margin:5px 8px}section.content{padding:55px 0}}
+</style>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFZ2L3Q3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<header><div class="wrap head">
+<a class="brand" href="#"><span class="brand-mark">🍗</span><span>KFC <em>CHICKEN</em></span></a>
+<nav><a href="#why">Why learn AI?</a><a href="#learn">What you'll learn</a><a href="#faq">FAQs</a><a class="navbtn" href="#start">Get started →</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="pill">🍗 A fresh serving of AI knowledge</span>
+<h1>AI looks confusing?<br><em>Let's make it crispy-simple.</em></h1>
+<p class="lead">Never coded before? Think AI is a robot that will steal your chicken bucket? Relax! KFC CHICKEN brings you a fun, beginner-friendly introduction to AI — starting from the absolute basics.</p>
+<a class="btn primary" href="#start">I'm hungry to learn AI →</a>
+<a class="btn secondary" href="#learn">Show me the menu</a>
+<p class="micro">✓ No coding experience needed &nbsp; ✓ Simple lessons &nbsp; ✓ Questions always welcome</p>
+</div>
+<div class="art"><div class="glow"></div><div class="panel">
+<div class="panel-top">KFC CHICKEN · AI STARTER MENU</div>
+<div class="bot">🤖🍗</div>
+<h3>Hello, human!<br>Ready for your first AI bite?</h3>
+<p>Today's special: Artificial Intelligence — explained from zero.</p>
+<div class="chat"><b>You:</b> “Do I need to be a genius?”<br><b>AI:</b> “Nope. Just curious. And maybe a little hungry.” 😄</div>
+</div><div class="float f1">🧠 Brain food, not jargon</div><div class="float f2">🎯 Beginner mode: ON</div></div>
+</div></section>
+<div class="trust"><div class="wrap"><span>START FROM ZERO</span><span>🍟 EASY EXPLANATIONS</span><span>💡 REAL-LIFE EXAMPLES</span><span>🙋 NO SILLY QUESTIONS</span></div></div>
+<section class="content" id="why"><div class="wrap">
+<div class="center"><span class="eyebrow">WHY LEARN AI?</span><h2>Don't let AI become the chicken you can't catch.</h2><p>AI is already helping people study, work, create and solve everyday problems. You don't need to learn everything in one day. Start with the basics and grow step by step.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🌱</div><h3>Start with the basics</h3><p>Discover what AI means, how it works and where you already see it in daily life.</p></article>
+<article class="card"><div class="icon">🧰</div><h3>Try popular AI tools</h3><p>Explore beginner-friendly tools for writing, learning, brainstorming and creativity.</p></article>
+<article class="card"><div class="icon">🚀</div><h3>Build your confidence</h3><p>Learn how to ask better questions, check AI answers and create small projects.</p></article>
+</div></div></section>
+<div class="joke"><div class="wrap joke-inner"><div><span class="eyebrow" style="color:#ffd16b">A QUICK REALITY CHECK</span><h2>You don't need a computer science degree.<br>Or a secret recipe from a robot.</h2><p>Curiosity is enough to begin. We'll serve the learning one bite at a time.</p></div><div class="big-emoji">🤖🍗</div></div></div>
+<section class="content" id="learn"><div class="wrap">
+<div class="center"><span class="eyebrow">YOUR LEARNING MENU</span><h2>From “AI what?” to “Look what I made!”</h2><p>Three simple steps. No extra-spicy technical jargon.</p></div>
+<div class="steps">
+<div class="step"><b>01 / UNDERSTAND</b><h3>AI, served simply</h3><p>Learn AI, machine learning and generative AI with everyday examples.</p></div>
+<div class="step"><b>02 / EXPLORE</b><h3>Meet the tools</h3><p>Try AI assistants and discover how prompts help you get better answers.</p></div>
+<div class="step"><b>03 / CREATE</b><h3>Make your first project</h3><p>Use your new knowledge in fun activities and beginner-friendly projects.</p></div>
+</div></div></section>
+<section class="content" style="padding-top:0"><div class="wrap"><div class="offer">
+<div><span class="eyebrow">THE FIRST BITE IS THE BEST BITE</span><h2>Give your curiosity a crispy upgrade.</h2><p>Start learning AI with KFC CHICKEN. No experience required — just bring your curiosity!</p></div>
+<a class="btn primary" href="#start">Let's get learning →</a>
+</div></div></section>
+<section class="content" id="faq"><div class="wrap">
+<div class="center"><span class="eyebrow">FREQUENTLY ASKED QUESTIONS</span><h2>FAQs — no need to whisper!</h2></div>
+<div class="faq">
+<details><summary>Do I need coding experience?</summary><p>No. This beginner landing page introduces AI from the basics. You can explore coding later if you want to become an AI developer.</p></details>
+<details><summary>Is this for complete beginners?</summary><p>Yes! It's designed for people learning about Artificial Intelligence for the very first time.</p></details>
+<details><summary>Will AI eat my chicken?</summary><p>We cannot promise anything about a very hungry robot. But this training is about understanding AI, not feeding it your lunch.</p></details>
+<details><summary>What will I learn first?</summary><p>You'll start with what AI is, common examples, useful AI tools and how to write simple prompts.</p></details>
+</div></div></section>
+<section class="final" id="start"><span class="eyebrow">READY TO TAKE YOUR FIRST BITE?</span>
+<h2>Learn AI from zero.<br><span style="color:var(--red)">Stay curious. Stay crispy.</span></h2>
+<p>Your AI journey starts with one small step. Get in touch to learn more about beginner AI training from KFC CHICKEN.</p>
+<a class="btn primary" href="mailto:hello@kfcchicken.example?subject=AI%20Beginner%20Training%20Enquiry">I'm in — tell me more →</a>
+<p class="micro">KFC CHICKEN · A fun introduction to AI learning.</p>
+</section>
+</main>
+<footer><div class="wrap foot"><span><b>KFC CHICKEN</b> · Learn AI from the basics.</span><span>© 2026 KFC CHICKEN. Replace sample contact details before publishing.</span></div></footer>
+</body></html>
